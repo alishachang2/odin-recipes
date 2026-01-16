@@ -1,0 +1,1 @@
+Recipes is a project with the goal to learn basic HTML
